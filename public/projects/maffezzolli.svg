@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Maffezzolli">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#166534"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#g)"/>
+  <text x="480" y="290" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="48" font-weight="600">Maffezzolli</text>
+  <text x="480" y="350" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-family="system-ui,sans-serif" font-size="24">Antecipação de FGTS</text>
+</svg>
