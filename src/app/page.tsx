@@ -9,7 +9,6 @@ import type { ReactNode } from "react";
 export const metadata: Metadata = createMetadata({
   title: siteCopy.home.metaTitle,
   description: siteCopy.home.metaDescription(
-    siteConfig.name,
     siteConfig.description
   ),
   path: "/",

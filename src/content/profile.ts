@@ -99,9 +99,8 @@ export const siteCopy = {
     ] as const,
   },
   home: {
-    metaTitle: "Início",
-    metaDescription: (siteName: string, description: string) =>
-      `Bem-vindo ao ${siteName}. ${description}`,
+    metaTitle: "França Dev",
+    metaDescription: (description: string) => `${description}`,
   },
   experience: {
     title: "Experiência",
