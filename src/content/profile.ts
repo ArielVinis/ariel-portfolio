@@ -25,8 +25,8 @@ export const profile = {
     github: "https://github.com/ArielVinis",
   },
   portrait: {
-    src: "/anime.png",
-    hoverSrc: "/profile.jpeg",
+    src: "/profile.png",
+    hoverSrc: "/profile.png",
     alt: "Retrato profissional de Ariel Vinicius França",
   },
   ogImage: "/og-image.png",
