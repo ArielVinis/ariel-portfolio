@@ -25,8 +25,8 @@ export const profile = {
     github: "https://github.com/ArielVinis",
   },
   portrait: {
-    src: "/profile.png",
-    hoverSrc: "/profile.png",
+    src: "/profile.jpeg",
+    hoverSrc: "/profile.jpeg",
     alt: "Retrato profissional de Ariel Vinicius França",
   },
   ogImage: "/og-image.png",
@@ -93,9 +93,9 @@ export const siteCopy = {
       "Sobre Ariel Vinicius França — trajetória, formação e como entrar em contato.",
     greetingPrefix: "Olá! Eu sou",
     paragraphs: [
-      "Desenvolvedor full stack com back-end em Java/Spring Boot e Node.js/TypeScript, e front-end em React/Next.js. Desde 2024 construo sistemas em produção de ponta a ponta — entre atuação CLT/PJ e projetos freelance/pessoais, incluindo um SaaS multi-tenant em produção e uma API vendida comercialmente.",
-      "Tenho experiência prática com PostgreSQL (modelagem e migrations), APIs REST versionadas, testes automatizados e fluxo Git/GitFlow com pull requests e code review. Visão orientada a negócio: construo soluções pensando em quem usa no dia a dia, não só na entrega técnica.",
-      "Hoje sigo aprofundando Java/Spring no dia a dia e entregando produtos reais — com autonomia em arquitetura, backend, frontend, banco e deploy.",
+      "Desenvolvedor full stack com back-end em Java/Spring Boot, Node.js/TypeScript e Python/FastAPI, e front-end em React/Next.js. Desde 2024 construo sistemas em produção de ponta a ponta — entre atuação CLT/PJ e projetos freelance/pessoais, incluindo um SaaS multi-tenant em produção e uma API vendida comercialmente.",
+      "Tenho experiência prática com PostgreSQL (modelagem e migrations), APIs REST, testes automatizados e fluxo Git/GitFlow com pull requests e code review. Visão orientada a negócio: construo soluções pensando em quem usa no dia a dia, não só na entrega técnica.",
+      "Hoje sigo aprofundando Java/Spring Boot e Node.js/TypeScript no dia a dia e entregando produtos reais com autonomia em arquitetura, backend, frontend, banco e deploy.",
     ] as const,
   },
   home: {
@@ -173,11 +173,11 @@ export const skills: string[] = [
   "Java e Spring Boot",
   "Node.js e TypeScript",
   "React e Next.js",
-  "PostgreSQL e Prisma",
-  "Auth, RBAC e billing",
-  "Testes e qualidade",
+  "Banco de dados relacional e NoSQL",
+  "Autenticação e autorização",
+  "Integrações de pagamento",
+  "Testes automatizados",
   "Docker e CI/CD",
-  "IA no fluxo de desenvolvimento",
 ];
 
 export type StackChip = {
