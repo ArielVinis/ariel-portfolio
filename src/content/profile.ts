@@ -3,6 +3,7 @@ import {
   CalendarDays,
   HeartHandshake,
   Landmark,
+  Languages,
   Layers,
   Stethoscope,
 } from "lucide-react";
@@ -15,7 +16,7 @@ export const profile = {
   title: "Desenvolvedor Full Stack",
   headlineLines: ["Dev full stack", "Java · Spring · Node · React"] as const,
   tagline:
-    "Construo sistemas em produção de ponta a ponta desde 2024 — back-end, front-end e visão de negócio.",
+    "Projeto e construo APIs e sistemas do banco à interface — SaaS multi-tenant, CRM e IA.",
   location: "Forquilhinhas — São José / SC",
   email: "france.dev@outlook.com",
   phone: "+55 (48) 9 9900-1799",
@@ -36,16 +37,19 @@ export const profile = {
 export const siteCopy = {
   name: "Ariel França",
   description:
-    "Portfólio de Ariel Vinicius França — desenvolvedor full stack com Java/Spring Boot, Node.js e React/Next.js, construindo produtos em produção desde 2024.",
+    "Portfólio de Ariel Vinicius França — desenvolvedor full stack com foco em back-end. APIs, SaaS multi-tenant, integrações CRM e recursos de IA.",
   keywords: [
     "Ariel França",
     "desenvolvedor full stack",
+    "back-end",
+    "TypeScript",
     "Java",
-    "Spring Boot",
     "Node.js",
+    "NestJS",
+    "Spring Boot",
     "React",
     "Next.js",
-    "TypeScript",
+    "AWS",
     "portfólio",
     "São José SC",
   ],
@@ -93,9 +97,9 @@ export const siteCopy = {
       "Sobre Ariel Vinicius França — trajetória, formação e como entrar em contato.",
     greetingPrefix: "Olá! Eu sou",
     paragraphs: [
-      "Desenvolvedor full stack com back-end em Java/Spring Boot, Node.js/TypeScript e Python/FastAPI, e front-end em React/Next.js. Desde 2024 construo sistemas em produção de ponta a ponta — entre atuação CLT/PJ e projetos freelance/pessoais, incluindo um SaaS multi-tenant em produção e uma API vendida comercialmente.",
-      "Tenho experiência prática com PostgreSQL (modelagem e migrations), APIs REST, testes automatizados e fluxo Git/GitFlow com pull requests e code review. Visão orientada a negócio: construo soluções pensando em quem usa no dia a dia, não só na entrega técnica.",
-      "Hoje sigo aprofundando Java/Spring Boot e Node.js/TypeScript no dia a dia e entregando produtos reais com autonomia em arquitetura, backend, frontend, banco e deploy.",
+      "Desenvolvedor full stack com foco em back-end. Projeto e construo APIs e sistemas do banco de dados à interface, com experiência em SaaS multi-tenant em produção, integrações com CRM e recursos de IA.",
+      "Desde 2024 atuo em ferramentas internas e projetos próprios, incluindo um SaaS multi-tenant em produção, uma API vendida comercialmente e diversas automações e integrações.",
+      "Atualmente desenvolvo APIs e backend para a Roxo, empresa americana de tradução de documentos — Node.js e TypeScript, com CRM, IA, Astro, Redis e AWS.",
     ] as const,
   },
   home: {
@@ -129,8 +133,14 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
+    company: "Roxo — Document Translation Company",
+    role: "Software Engineer",
+    period: "Out 2026 – presente",
+    brand: "#7C3AED",
+  },
+  {
     company: "AG TaxTech",
-    role: "Assistente de TI",
+    role: "Assistente — Inovação e Tecnologia",
     period: "Set 2025 – Ago 2026",
     brand: "#0F172A",
   },
@@ -169,15 +179,16 @@ export const education: EducationEntry[] = [
 ];
 
 export const skills: string[] = [
-  "APIs REST e back-end",
+  "APIs e sistemas full stack",
+  "Foco em back-end",
+  "Node.js, NestJS e Fastify",
   "Java e Spring Boot",
-  "Node.js e TypeScript",
-  "React e Next.js",
-  "Banco de dados relacional e NoSQL",
-  "Autenticação e autorização",
-  "Integrações de pagamento",
-  "Testes automatizados",
-  "Docker e CI/CD",
+  "Python e FastAPI",
+  "React, Next.js e Astro",
+  "PostgreSQL, Redis e AWS",
+  "Integrações CRM e IA",
+  "Vitest, JUnit e Playwright",
+  "Clean Code, SOLID e DDD",
 ];
 
 export type StackChip = {
@@ -189,21 +200,29 @@ export type StackChip = {
 };
 
 export const stackChips: StackChip[] = [
-  { label: "Java", slug: "openjdk", bg: "#ED8B00", fg: "#0a0a0a" },
-  { label: "Spring Boot", slug: "springboot", bg: "#6DB33F", fg: "#ffffff" },
-  { label: "Node.js", slug: "nodedotjs", bg: "#339933", fg: "#ffffff" },
   { label: "TypeScript", slug: "typescript", bg: "#2F74C0", fg: "#ffffff" },
+  { label: "Java", slug: "openjdk", bg: "#ED8B00", fg: "#0a0a0a" },
+  { label: "Node.js", slug: "nodedotjs", bg: "#339933", fg: "#ffffff" },
+  { label: "NestJS", slug: "nestjs", bg: "#E0234E", fg: "#ffffff" },
+  { label: "Fastify", slug: "fastify", bg: "#000000", fg: "#ffffff" },
+  { label: "Spring Boot", slug: "springboot", bg: "#6DB33F", fg: "#ffffff" },
   { label: "React", slug: "react", bg: "#1FB6CB", fg: "#ffffff" },
   { label: "Next.js", slug: "nextdotjs", bg: "#1f1f1f", fg: "#ffffff" },
   { label: "PostgreSQL", slug: "postgresql", bg: "#4169E1", fg: "#ffffff" },
-  { label: "Prisma", slug: "prisma", bg: "#2D3748", fg: "#ffffff" },
   { label: "Docker", slug: "docker", bg: "#2496ED", fg: "#ffffff" },
-  { label: "Tailwind CSS", slug: "tailwindcss", bg: "#2BBCF5", fg: "#ffffff" },
   { label: "GitHub", slug: "github", bg: "#181717", fg: "#ffffff" },
   { label: "Cursor", slug: "cursor", bg: "#111111", fg: "#ffffff" },
   { label: "Git", slug: "git", bg: "#F05032", fg: "#ffffff" },
   { label: "MongoDB", slug: "mongodb", bg: "#47A248", fg: "#ffffff" },
   { label: "Redis", slug: "redis", bg: "#DC382D", fg: "#ffffff" },
+  { label: "Astro", slug: "astro", bg: "#FF5D01", fg: "#ffffff" },
+  {
+    label: "AWS",
+    slug: "aws",
+    bg: "#FF9900",
+    fg: "#0a0a0a",
+    iconUrl: "/aws.svg",
+  },
   { label: "RabbitMQ", slug: "rabbitmq", bg: "#FF6600", fg: "#ffffff" },
   { label: "Python", slug: "python", bg: "#3776AB", fg: "#ffffff" },
   { label: "Django", slug: "django", bg: "#092E20", fg: "#ffffff" },
@@ -226,6 +245,19 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    id: "roxo",
+    icon: Languages,
+    iconLabel: "Roxo",
+    title:
+      "APIs e backend para empresa americana de tradução de documentos — arquitetura, CRM e IA.",
+    description:
+      "Node.js e TypeScript na camada de serviços, com integrações de CRM, recursos de inteligência artificial, Astro, Redis e AWS. Atuação remota (Flórida / EUA).",
+    meta: "Roxo · Software Engineer · 2026 – presente",
+    imageRatio: 16 / 10,
+    image: "/projects/roxo.svg",
+    imageAlt: "Preview do trabalho em backend na Roxo",
+  },
   {
     id: "movi",
     icon: Stethoscope,
