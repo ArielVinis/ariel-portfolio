@@ -17,10 +17,10 @@ export const profile = {
   headlineLines: ["Dev full stack", "Java · Spring · Node · React"] as const,
   tagline:
     "Projeto e construo APIs e sistemas do banco à interface — SaaS multi-tenant, CRM e IA.",
-  location: "Forquilhinhas — São José / SC",
+  location: "Florianópolis / SC",
   email: "france.dev@outlook.com",
   phone: "+55 (48) 9 9900-1799",
-  siteUrl: "https://ariel-dev.francetech.com.br",
+  siteUrl: "https://ariel.francetech.com.br",
   social: {
     linkedin: "https://linkedin.com/in/arielvinis",
     github: "https://github.com/ArielVinis",
@@ -51,7 +51,7 @@ export const siteCopy = {
     "Next.js",
     "AWS",
     "portfólio",
-    "São José SC",
+    "Florianópolis SC",
   ],
   nav: {
     ariaLabel: "Principal",
