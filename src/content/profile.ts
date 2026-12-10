@@ -17,7 +17,6 @@ export const profile = {
   headlineLines: ["Dev full stack", "Java · Spring · Node · React"] as const,
   tagline:
     "Projeto e construo APIs e sistemas do banco à interface — SaaS multi-tenant, CRM e IA.",
-  location: "Florianópolis / SC",
   email: "france.dev@outlook.com",
   phone: "+55 (48) 9 9900-1799",
   siteUrl: "https://ariel.francetech.com.br",
