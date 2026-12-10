@@ -10,25 +10,24 @@ Documento de referência com todos os textos da UI, origem no currículo e ideia
 
 ## 1. Identidade e SEO
 
-| Campo              | Valor                                                                                                                                                     |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nome completo      | Ariel Vinicius França                                                                                                                                     |
-| Nome curto         | Ariel                                                                                                                                                     |
-| Nome de exibição   | Ariel França                                                                                                                                              |
-| Título             | Desenvolvedor Full Stack                                                                                                                                  |
-| Headline (linha 1) | Full stack · foco em back-end                                                                                                                             |
-| Headline (linha 2) | Node · Java · TypeScript                                                                                                                                  |
-| Tagline            | Projeto e construo APIs e sistemas do banco à interface — SaaS multi-tenant, CRM e IA.                                                                    |
-| Local              | Florianópolis / SC                                                                                                                                        |
-| E-mail             | france.dev@outlook.com                                                                                                                                    |
-| Telefone           | +55 (48) 9 9900-1799                                                                                                                                      |
-| LinkedIn           | https://linkedin.com/in/arielvinis                                                                                                                        |
-| GitHub             | https://github.com/ArielVinis                                                                                                                             |
-| URL do site        | https://ariel.francetech.com.br                                                                                                                           |
-| Foto               | `/profile.jpeg`                                                                                                                                           |
-| OG image           | `/og-image.png` (banner LinkedIn)                                                                                                                         |
-| Meta description   | Portfólio de Ariel Vinicius França — desenvolvedor full stack com Java/Spring Boot, Node.js e React/Next.js, construindo produtos em produção desde 2024. |
-| Locale             | `pt_BR` / `lang="pt-BR"`                                                                                                                                  |
+| Campo              | Valor                                                                                                                                          |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nome completo      | Ariel Vinicius França                                                                                                                          |
+| Nome curto         | Ariel                                                                                                                                          |
+| Nome de exibição   | Ariel França                                                                                                                                   |
+| Título             | Desenvolvedor Full Stack                                                                                                                       |
+| Headline (linha 1) | Dev full stack                                                                                                                                 |
+| Headline (linha 2) | Java · Spring · Node · React                                                                                                                   |
+| Tagline            | Projeto e construo APIs e sistemas do banco à interface — SaaS multi-tenant, CRM e IA.                                                         |
+| E-mail             | france.dev@outlook.com                                                                                                                         |
+| Telefone           | +55 (48) 9 9900-1799                                                                                                                           |
+| LinkedIn           | https://linkedin.com/in/arielvinis                                                                                                             |
+| GitHub             | https://github.com/ArielVinis                                                                                                                  |
+| URL do site        | https://ariel.francetech.com.br                                                                                                                |
+| Foto               | `/profile.jpeg`                                                                                                                                |
+| OG image           | `/og-image.png` (banner LinkedIn)                                                                                                              |
+| Meta description   | Portfólio de Ariel Vinicius França — desenvolvedor full stack com foco em back-end. APIs, SaaS multi-tenant, integrações CRM e recursos de IA. |
+| Locale             | `pt_BR` / `lang="pt-BR"`                                                                                                                       |
 
 **Origem:** cabeçalho e PERFIL do currículo; URL confirmada pelo autor.
 
@@ -54,7 +53,7 @@ Documento de referência com todos os textos da UI, origem no currículo e ideia
 | Campo        | Texto                                                                                  |
 | ------------ | -------------------------------------------------------------------------------------- |
 | Saudação     | Olá, eu sou Ariel                                                                      |
-| Headline     | Full stack · foco em back-end / Node · Java · TypeScript                               |
+| Headline     | Dev full stack / Java · Spring · Node · React                                          |
 | Subtexto     | Projeto e construo APIs e sistemas do banco à interface — SaaS multi-tenant, CRM e IA. |
 | CTA contato  | Contato                                                                                |
 | CTA trabalho | Ver meu trabalho                                                                       |
