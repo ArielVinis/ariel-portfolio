@@ -2,7 +2,7 @@
 
 Site pessoal, desenvolvedor full stack (Java · Spring · Node · React).
 
-- **Produção:** https://ariel-dev.francetech.com.br
+- **Produção:** https://ariel.francetech.com.br
 - **Idioma:** português (BR)
 - **Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4
 
